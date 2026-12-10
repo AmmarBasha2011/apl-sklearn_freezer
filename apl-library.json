@@ -1,20 +1,20 @@
 {
-  "name": "sklearn_freezer",
-  "package": "sklearn_freezer",
-  "version": "1.0.0",
-  "title": "مكتبة sklearn_freezer للغة APL",
-  "description": "مكتبة sklearn_freezer للغة APL. كلمات عربية للغة APL تلف حزمة sklearn_freezer.",
-  "entry": "sklearn_freezer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sklearn_freezer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sklearn_freezer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sklearn_freezer"
+ "name": "sklearn_freezer",
+ "package": "sklearn_freezer",
+ "version": "1.0.0",
+ "title": "مكتبة sklearn_freezer للغة APL",
+ "description": "تجميع مصنّفات scikit-learn لسرعة أعلى بأسماء عربية: المترجمات والواجهات.",
+ "entry": "sklearn_freezer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sklearn_freezer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sklearn_freezer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sklearn_freezer"
 }
